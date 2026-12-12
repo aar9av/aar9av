@@ -45,7 +45,7 @@
 | Project | Platform & Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
 | **Reward Max**<br/>*AI-Powered Credit Card Optimizer* | **Android, Web, Windows**<br/>`.NET 10` · `Neon PostgreSQL` · `EF Core` · `Google Gemini AI` · `Firebase` · `Caching` · `Flutter` | Suggests the optimal platform & credit card combination per expense category with backend caching to minimize repeated AI calls. | [Repo](https://github.com/aar9av/Reward-Max-Backend) · [Live](https://aar9av.github.io/reward-max/) |
-| **Sicilian Defence**<br/>*Interactive Chess Game* | **Android, Web, Windows**<br/>`Flutter` · `Dart` · `Firebase Authentication` · `Google Gemini AI` | Complete chess rules engine implemented from scratch (castling, promotion, checkmate, real-time legal moves) with local 2P and Gemini AI modes. | [Repo](https://github.com/aar9av/Sicillian_Defence) |
+| **Sicilian Defence**<br/>*Interactive Chess Game* | **Android, Web, Windows**<br/>`Flutter` · `Dart` · `Google Gemini AI` | Complete chess rules engine implemented from scratch (castling, promotion, checkmate, real-time legal moves) with local 2P and Gemini AI modes. | [Repo](https://github.com/aar9av/sicilian-defence) · [Live](https://aar9av.github.io/sicilian-defence/) |
 
 ---
 
